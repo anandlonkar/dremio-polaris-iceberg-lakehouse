@@ -1,0 +1,3 @@
+pyiceberg[s3fs,pyarrow]==0.9.*
+pandas==2.2.*
+python-dotenv==1.0.*

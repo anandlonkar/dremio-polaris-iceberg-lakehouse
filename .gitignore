@@ -1,0 +1,6 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+scripts/.principal-credentials.env
+.DS_Store
