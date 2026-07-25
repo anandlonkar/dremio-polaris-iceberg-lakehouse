@@ -282,15 +282,3 @@ and a credential rotation process.
   runs as `dremio` (999), so without it Dremio cannot write to `paths.dist`.
 - `scripts/.principal-credentials.env` is gitignored — it's generated locally, not committed.
 - To wipe everything: `docker compose down -v`
-
-## Pushing to GitHub
-This repo is local-only (`git init` + first commit). To push it:
-```bash
-gh repo create <repo-name> --private --source=. --remote=origin --push
-```
-or manually:
-```bash
-git remote add origin git@github.com:<your-username>/<repo-name>.git
-git branch -M main
-git push -u origin main
-```
